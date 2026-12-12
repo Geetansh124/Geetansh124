@@ -40,6 +40,8 @@ I'm learning to clean and prepare data for modeling in Python notebooks.
 #### DevOps & Cloud
 
 ![AWS](https://img.shields.io/badge/Amazon_Web_Services-232F3E?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-1D63ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes (K8s)](https://img.shields.io/badge/Kubernetes_%28K8s%29-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
 I deployed an **AI agent on AWS**.
 
